@@ -1,8 +1,13 @@
 Since I was 8 was have loved flight. Early in 2017 I bought a RC airplane, it was fantastic but I wanted better. Store-bought is fine, but I really enjoy making things myself and fully customizing them to my vision. There have been 4 prototypes so far. 
 
->![image](https://user-images.githubusercontent.com/111907274/229309527-3b4ff9eb-07d8-413a-a4ef-fce8680a17b8.png)
+>![image]()
 
 Versions 1-4 from Right to left.
+
+<img src="![image](https://user-images.githubusercontent.com/111907274/229313024-d67729ea-5751-4591-a374-c45987620100.png)" width="500">
+
+[Version 2 Vertical Climb](https://www.youtube.com/shorts/ZghQRjkN-7c)
+
 ## Version 1 -Flying Wing
 This was a large learning experience. It flew exactly once before wrecking and damaging the nose.
 - **Hardware:**
@@ -55,17 +60,16 @@ This airframe was *terrible*. It was impossible to control at any speed. Everyti
 
 
 ## Version 4 -Bigger is Better
-This was essentially a recreation of what worked with a few tweaks. To date (3/20/2023), it has made 20+ flights. These flights have furthered tuning aspects of discussed in the opening of Version 2. It is larger than all previous airframes to allow for a larger lifting capacity. See photo at end of Version 4.
+This was essentially a recreation of what worked with a few tweaks. To date (3/20/2023), it has made 20+ flights. These flights have furthered tuning aspects of discussed in the opening of Version 2. It is larger than all previous airframes to allow for a larger lifting capacity. See the photo at end of Version 4.
 - **Hardware:**
-This was exactly the same as version 1, see version 1 *hardware* section. All of the electronics were stripped and used in this design. Some additional foam was used to solve stabilization issues.
+Because of the equipment casualties in Version 3, Version 4 got some new components. 2 25-gram servos were used. Along with a 670w motor and 60-amp ESC. The propellor size was also increased up to 14 inches.
 - **Design:**
-The benefits of the flying wing design (as discussed in version 1 *design*) were paying off. The biggest addition made was the addition of a total of 3 vertical stabilizers. 1 on either side of the wing and 1 on the underside of the airframe that doubled as a landing skid. The airframe as a whole was also elongated to decrease pitch (angle of attack) sensitivity.
+This airframe is the same as Version 2 with 2 modifications. The foam that was used was twice as thick, and the airframe is a couple of inches bigger in every direction. The goal being bigger and stronger.
 - **Construction:**
-Everything from version 1 *construction* was replicated with 2 major changes. 
-    1. A resistive-wire-based foam cutter was made and used to quickly get the wing to the rough shape.
-    2. Additional hot glue and foam were used to add the vertical stabilizers.
-The orbital sander was then used to finish the shape.
+The airframe was shaped using the previously built foam cutter and honed with 60-grit sandpaper. A 14-inch propellor with a medium pitch was used for good torque and still decent speed. The 3D-printed motor mount that was used in all previous versions, was replaced with an Aluminum one due to a new motor/motor-mounting style, and strength. The additional thickness of the airframe allowed the battery and some electrical components to be placed inside the frame.
 - **Performance:** 
-This airframe was significantly better. It made 50+ flights (approx 3 hours of flight time). It proved capable of lifting quite a bit and taking wreck after wreck. Having a reliable airframe allowed the reliability of other systems to be tested. For instance the battery mounting system (see image below), and the elevon fixation. In the end, it was a catastrophic airframe failure that necessitated Version 3.
+This airframe was significantly better than Version 2, and exponentially better than Version 3. Version 4 has made 20+ flights (approx 1 hour of flight time). It proved capable of lifting more than Version 2. It currently has 5 mounting points on the bottom of the wing for rocket engines, model rockets, live stream camera/s, and bottle rockets. Another project that I am working on is a remote ignition/deployment system for onboard rockets and servos.
 
 ><img src="https://user-images.githubusercontent.com/111907274/229311982-ebc69814-39fc-408b-8ccb-a7cbafcf91d7.png" width="500">
+
+Size comparison of all airframes. V4 (on bottom), V2, V1, V3 (on top)

@@ -2,15 +2,29 @@ Since I was 8 was have loved flight. Early in 2017 I bought a RC airplane, it wa
 
 >![image](https://user-images.githubusercontent.com/111907274/229313107-72c8bae3-3c34-47bc-8ae7-3095dcde2e78.png)
 
-Versions 1-4 from Right to left.
+Versions 1—4 from Right to left.
 
 <img src="https://user-images.githubusercontent.com/111907274/229313246-b5cdd58e-52ea-49d2-9a63-1caa29513bdf.png" width="181">    
 <img src="https://user-images.githubusercontent.com/111907274/229313358-682e38c0-7155-40a1-b226-434eda86f9ba.png" width="200">
 
-[Version 2 Vertical Climb ](https://www.youtube.com/shorts/ZghQRjkN-7c)
-[&nbsp; &nbsp; Version 2 Take Off](https://youtube.com/shorts/ipj5lNY67BM)
+[Version 2 Vertical Climb &nbsp; &nbsp;](https://www.youtube.com/shorts/ZghQRjkN-7c)
+[Version 2 Take Off](https://youtube.com/shorts/ipj5lNY67BM)
 
-## Version 1 -Flying Wing
+## Tools Used
+    - Band Saw
+    - Razor Blade
+    - FDM 3D printer
+    - Fusion 360
+    - Drill
+    - Hotglue Gun
+    - Orbital Sander
+    - Belt Sander
+    - Soldering Iron
+    - Pliers (Rugular, Needle Nose, Cutter)
+    - Wire Foam Cutter
+    - Assorted Screw Drivers
+
+## Version 1 - Flying Wing
 This was a large learning experience. It flew exactly once before wrecking and damaging the nose.
 - **Hardware:**
 The structural portions of the design were made with foam and hot glue. The control system was a spectrum A636 6ch receiver paired with a Spectrum transmitter. The receiver interfaced with 2 generic 8g servos, and a 40amp ESC and Motor.
@@ -22,10 +36,10 @@ When setting out to make an airplane, the flying wing was chosen over a more tra
     4. increased wing real estate - The goal was to be able to carry payloads, a large wing was ideal.
     5. cost - electronics and propellor placed central to the wing, reducing exposure of $$$ parts
 - **Construction:**
-This version was made exclusively with foam. It was relatively strong and easy to shape. An orbital sander and 60-grit sandpaper was use to shape the wing. This was a long and messy process that was improved in future versions. The control surfaces (2 elevons) were also made with foam. They were attached with tape in a configuration to allow for a hinge motion. Short sections of steel wire were used to attach the servo horns to the elevons. No landing gear was attached. No tail was attached. Tinkecad was used to make a motor mount that would allow the motor/propeller combo to be glued to the frame.
+This version was made exclusively with foam. It was relatively strong and easy to shape. An orbital sander and 60-grit sandpaper was use to shape the wing. This was a long and messy process that was improved in future versions. The control surfaces (2 elevons) were also made with foam. They were attached with tape in a configuration to allow for a hinge motion. Short sections of steel wire were used to attach the servo horns to the elevons. No landing gear was attached. No tail was attached. Fusion 360 was used to make a motor mount that would allow the motor/propeller combo to be glued to the frame.
 - **Performance:** 
 It made a total of one flight. The power-to-weight ratio was excellent and allowed it to gain altitude quickly. The lack of any vertical stabilization was it's *down fall*. The Roll axis was controlled sufficiently, but with no Yaw control, it started to spin in a way that wasn't recoverable. The nose of the Airplane was irreparably damaged. Due to foresight in wing design, no electronics were harmed.
-## Version 2 -Adding a Tail
+## Version 2 - Adding a Tail
 This was a huge milestone in the version history. It would make upwards of 50 flights and allow for the tuning of many aspects, including: center of gravity, elevon trim, wing shape, thrust vector (relative to airframe) and other subtle parameters.
 - **Hardware:**
 This was exactly the same as version 1, see version 1 *hardware* section. All of the electronics were stripped and used in this design. Some additional foam was used to solve stabilization issues.
@@ -45,7 +59,7 @@ The battery mount failed and the battery fell into the propeller.
 
 The final result of Version 2
 
-## Version 3 -Small and Fast
+## Version 3 - Small and Fast
 The previous version was good, but slow. The goal for this one was 60+ mph and to prepare for a 100mph airplane. This airframe made 3 flights before it was retired due to being totally controllable.
 - **Hardware:**
 This airframe was made out of sign-board, hot glue, wire, and some foam. The electronics stayed the same.
@@ -61,7 +75,7 @@ This airframe was *terrible*. It was impossible to control at any speed. Everyti
 [Attempted Flight of Version 3](https://www.youtube.com/shorts/jJWCqri4TEw "")
 
 
-## Version 4 -Bigger is Better
+## Version 4 - Bigger is Better
 This was essentially a recreation of what worked with a few tweaks. To date (3/20/2023), it has made 20+ flights. These flights have furthered tuning aspects of discussed in the opening of Version 2. It is larger than all previous airframes to allow for a larger lifting capacity. See the photo at end of Version 4.
 - **Hardware:**
 Because of the equipment casualties in Version 3, Version 4 got some new components. 2 25-gram servos were used. Along with a 670w motor and 60-amp ESC. The propellor size was also increased up to 14 inches.

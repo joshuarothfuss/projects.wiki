@@ -1,12 +1,14 @@
 Since I was 8 was have loved flight. Early in 2017 I bought a RC airplane, it was fantastic but I wanted better. Store-bought is fine, but I really enjoy making things myself and fully customizing them to my vision. There have been 4 prototypes so far. 
 
->![image]()
+>![image](https://user-images.githubusercontent.com/111907274/229313107-72c8bae3-3c34-47bc-8ae7-3095dcde2e78.png)
 
 Versions 1-4 from Right to left.
 
-<img src="![image](https://user-images.githubusercontent.com/111907274/229313024-d67729ea-5751-4591-a374-c45987620100.png)" width="500">
+<img src="https://user-images.githubusercontent.com/111907274/229313246-b5cdd58e-52ea-49d2-9a63-1caa29513bdf.png" width="181">    
+<img src="https://user-images.githubusercontent.com/111907274/229313358-682e38c0-7155-40a1-b226-434eda86f9ba.png" width="200">
 
-[Version 2 Vertical Climb](https://www.youtube.com/shorts/ZghQRjkN-7c)
+[Version 2 Vertical Climb ](https://www.youtube.com/shorts/ZghQRjkN-7c)
+[&nbsp; &nbsp; Version 2 Take Off](https://youtube.com/shorts/ipj5lNY67BM)
 
 ## Version 1 -Flying Wing
 This was a large learning experience. It flew exactly once before wrecking and damaging the nose.
@@ -68,7 +70,7 @@ This airframe is the same as Version 2 with 2 modifications. The foam that was u
 - **Construction:**
 The airframe was shaped using the previously built foam cutter and honed with 60-grit sandpaper. A 14-inch propellor with a medium pitch was used for good torque and still decent speed. The 3D-printed motor mount that was used in all previous versions, was replaced with an Aluminum one due to a new motor/motor-mounting style, and strength. The additional thickness of the airframe allowed the battery and some electrical components to be placed inside the frame.
 - **Performance:** 
-This airframe was significantly better than Version 2, and exponentially better than Version 3. Version 4 has made 20+ flights (approx 1 hour of flight time). It proved capable of lifting more than Version 2. It currently has 5 mounting points on the bottom of the wing for rocket engines, model rockets, live stream camera/s, and bottle rockets. Another project that I am working on is a remote ignition/deployment system for onboard rockets and servos.
+This airframe was significantly better than Version 2, and exponentially better than Version 3. Version 4 has made 20+ flights (approx 1 hour of flight time). It proved capable of lifting more than Version 2. It currently has 5 mounting points on the bottom of the wing for rocket engines, model rockets, live stream camera/s, and bottle rockets. Another project that I am working on is a remote ignition/deployment system for onboard rockets and servos. (See the page on Remote Ingitor)
 
 ><img src="https://user-images.githubusercontent.com/111907274/229311982-ebc69814-39fc-408b-8ccb-a7cbafcf91d7.png" width="500">
 

@@ -23,4 +23,5 @@ It was a late 90's ATV. 4-stroke. This one needed a battery and a carb cleaning 
 ## Yamaha Blaster 200
 This was an early 2000's 2 stoke. This one was bought without a top end. The previous owner had intended to replace the cylinder and lost interest after disassembly. Odds and ends were also missing, like a seat cover, and 1 break lever. A new top end was bought and installed. Proper break-in procedure was followed. All of this was fixed and sold for a 175% profit.
 
-<img src="https://user-images.githubusercontent.com/111907274/229376375-b2057e4d-89a3-4a8f-873e-559dc49a6e72.png" width="428">
+<img src="https://user-images.githubusercontent.com/111907274/229381018-b5e03f42-9a2b-44f5-a0b3-a2c5f06af46d.png" height="200">
+<img src="https://user-images.githubusercontent.com/111907274/229376375-b2057e4d-89a3-4a8f-873e-559dc49a6e72.png" height="200"

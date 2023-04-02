@@ -4,7 +4,7 @@ As my mowing business grow I needed to stop borrowing tools and start accruing m
 
 Picture of loading a Kawasaki Teryx onto the trailer. The trailer is about 1 year old as pictured
 
-## Tools Used
+## Tools/Skills Used
 - Angle Grinder
 - Table Saw
 - MIG Welder

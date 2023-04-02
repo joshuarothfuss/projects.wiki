@@ -5,6 +5,8 @@ I have a lot of Lithium Polymer batteries that have been used for remote control
 - Soldering Iron
 - Fine Tip Wire Snips
 - Mouser Electronics
+- Soldering
+- Electrical Analysis
 
 ## Troubleshooting
 The charger could turn on, but as soon as you started a charging session it would lose power and restart. I took it apart to see what was going on. After observing 3 power cycles, I found an IC that smoked when attempting to charge. I googled the number on the IC and found out that it was actually a MOSFET. It was rated for 8amps at 5MHz. 

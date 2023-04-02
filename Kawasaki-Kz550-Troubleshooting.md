@@ -26,3 +26,11 @@ I cleaned all this up with a wire brush and some cleaning agents. Fortunately, e
 
 ## Results
 In the end, I got a quality motorcycle, for a really good price. 
+
+<img src="https://user-images.githubusercontent.com/111907274/229329133-9dff4163-e7bc-4931-94ce-911256f096d1.png" width="500">
+
+[Kz550 Speed Run](https://youtu.be/KdAocnBkKT4 "")
+
+<img src="https://user-images.githubusercontent.com/111907274/229329270-1b012db1-8e11-42e6-b639-37fe4fbe0a09.png" width="500">
+
+[Kz550 Running](https://youtu.be/u8ggopdmy_8 "")

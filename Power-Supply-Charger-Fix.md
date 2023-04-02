@@ -1,6 +1,6 @@
 I have a lot of Lithium Polymer batteries that have been used for remote control cars, airplanes, scooters, and other random projects along the way. To support this I have 3 100w chargers. During operation 1 failed.
 
-## Tools Used
+## Tools/Skills Used
 - Basic Hand tools
 - Soldering Iron
 - Fine Tip Wire Snips

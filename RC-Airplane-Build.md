@@ -10,7 +10,7 @@ Versions 1—4 from Right to left.
 [Version 2 Vertical Climb &nbsp; &nbsp;](https://www.youtube.com/shorts/ZghQRjkN-7c)
 [Version 2 Take Off](https://youtube.com/shorts/ipj5lNY67BM)
 
-## Tools Used
+## Tools/Skills Used
 - Band Saw
 - Razor Blade
 - FDM 3D printer
@@ -22,6 +22,8 @@ Versions 1—4 from Right to left.
 - Soldering Iron
 - Wire Foam Cutter
 - Basic Hand Tools
+- Electrical Analysis
+- 3D-Modeling
 
 ## Version 1 - Flying Wing
 This was a large learning experience. It flew exactly once before wrecking and damaging the nose.

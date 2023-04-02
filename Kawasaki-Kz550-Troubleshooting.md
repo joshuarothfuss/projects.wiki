@@ -2,7 +2,7 @@ I bought a 1982 Kawasaki Kz550 to pull the engine from. I wanted any largish mot
 
 <img src="https://user-images.githubusercontent.com/111907274/229325623-12322c1a-c7eb-494b-8461-5dbc22e76347.png" width="400">
 
-## Tools Used
+## Tools/Skills Used
 - Compression Meter
 - Angle Grinder
 - Multimeter
@@ -10,6 +10,8 @@ I bought a 1982 Kawasaki Kz550 to pull the engine from. I wanted any largish mot
 - Wire Brushes (Assorted)
 - Metric Wrenches
 - Basic Hand Tools
+- Carb Tuning
+- Electrical Testing
 
 ## Troubleshooting
 

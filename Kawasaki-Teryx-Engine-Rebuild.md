@@ -31,10 +31,10 @@ Once the parts arrived the meticulous process of the reassembly was started. On 
 ## Result
 In the end, it ran very well and looked better than it had in a very long time. In the end it was sold for 400% what I had into it.
 
-<img src="https://user-images.githubusercontent.com/111907274/229324688-fd2cdda9-8770-4b54-8d56-e05042afcb46.png" width="600">
+<img src="https://user-images.githubusercontent.com/111907274/229324925-e353d6fd-c4e2-49ff-9d99-3ee5c738a45e.png" width="600">
 
-<img src="https://user-images.githubusercontent.com/111907274/229324688-fd2cdda9-8770-4b54-8d56-e05042afcb46.png" width="600">
+<img src="https://user-images.githubusercontent.com/111907274/229324967-3367e719-7945-435f-b7ad-6a9af10d3659.png" width="600">
 
-<img src="https://user-images.githubusercontent.com/111907274/229324688-fd2cdda9-8770-4b54-8d56-e05042afcb46.png" width="600">
+<img src="https://user-images.githubusercontent.com/111907274/229325009-061c1640-3225-4f78-a4c7-0f86a2e277ee.png" width="600">
 
-<img src="https://user-images.githubusercontent.com/111907274/229324688-fd2cdda9-8770-4b54-8d56-e05042afcb46.png" width="600">
+<img src="https://user-images.githubusercontent.com/111907274/229325056-6eb009af-7326-47ba-a13c-759124da0dcf.png" width="600">

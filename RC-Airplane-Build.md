@@ -11,18 +11,17 @@ Versions 1—4 from Right to left.
 [Version 2 Take Off](https://youtube.com/shorts/ipj5lNY67BM)
 
 ## Tools Used
-    - Band Saw
-    - Razor Blade
-    - FDM 3D printer
-    - Fusion 360
-    - Drill
-    - Hotglue Gun
-    - Orbital Sander
-    - Belt Sander
-    - Soldering Iron
-    - Pliers (Rugular, Needle Nose, Cutter)
-    - Wire Foam Cutter
-    - Assorted Screw Drivers
+- Band Saw
+- Razor Blade
+- FDM 3D printer
+- Fusion 360
+- Drill
+- Hotglue Gun
+- Orbital Sander
+- Belt Sander
+- Soldering Iron
+- Wire Foam Cutter
+- Basic Hand Tools
 
 ## Version 1 - Flying Wing
 This was a large learning experience. It flew exactly once before wrecking and damaging the nose.

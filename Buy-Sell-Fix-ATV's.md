@@ -12,7 +12,7 @@ When I see a good deal for anything with an engine, I usually can't help myself.
 ## Polaris Xplorer 200
 This is a typical 1999 2-stroke. It just wants to run. It was pretty simple. New spark plug, fresh fuel, and carb cleaning. Sold for 450% of what I had into it.
 
-<img src="https://user-images.githubusercontent.com/111907274/229378975-79c859cf-5397-47c5-90d8-5e05b0c99623.png" width="428">
+<img src="https://user-images.githubusercontent.com/111907274/229384291-3c693707-dac9-4a26-a4f7-c5957eb810bb.jpg" height="200">
 
 ## Polaris Sportsman 335
 It was a late 90's ATV. 4-stroke. This one needed a battery and a carb cleaning + adjustment. Additionally, the shift lever was frozen. This turned out to be the "Gear Selection Body" This was disassembled, cleaned, refilled with grease, and assembled. The cause of the damage was probably pulling on the lever too hard. Sold for 300% of what I had into it.

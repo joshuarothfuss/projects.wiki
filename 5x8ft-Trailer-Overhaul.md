@@ -5,15 +5,15 @@ As my mowing business grow I needed to stop borrowing tools and start accruing m
 Picture of loading a Kawasaki Teryx onto the trailer. The trailer is about 1 year old as pictured
 
 ## Tools Used
-    - Angle Grinder
-    - Table Saw
-    - MIG Welder
-    - drill
-    - impact driver
-    - multimeter
-    - rubber mallet
-    - assorted sockets/wrenches
-    - assorted clamps
+- Angle Grinder
+- Table Saw
+- MIG Welder
+- drill
+- impact driver
+- multimeter
+- rubber mallet
+- assorted sockets/wrenches
+- assorted clamps
 
 ## Materials
 The skeleton of the trailer was purchased as a "kit" from Northwestern Tool. It is very similar to the listing shown below except the one purchased was being clearanced, without wiring or lights. The tongue is also slightly different. Two 4x8 pieces of 3/4in green-treat plywood were bought for the deck. Some wiring, a 4-pin trailer connecter, tail lights, 5/8in conduit, and a box of self tapping screws were also used.

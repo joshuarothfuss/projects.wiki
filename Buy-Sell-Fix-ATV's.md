@@ -1,4 +1,4 @@
-When I see a good deal for anything with an engine, I usually can't help myself. Below are 3 ATV's that I've bought to flip. Also see *Kawasaki Teryx Engine Rebuild* and *Kz550 *
+When I see a good deal for anything with an engine, I usually can't help myself. Below are 3 ATV's that I've bought to flip. Also see *Kawasaki Teryx Engine Rebuild* and *Kawasaki Kz550 Troubleshooting*
 
 ## Tools/Skills Used
 - Flywheel Puller

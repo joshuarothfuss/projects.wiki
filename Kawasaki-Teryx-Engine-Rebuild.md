@@ -2,7 +2,7 @@ In 2021, a none-running, basket-case UTV was purchased. It had a 750cc carburate
 
 <img src="https://user-images.githubusercontent.com/111907274/229324470-be9a3876-d1c8-4822-afdc-c5cf40c797e3.png" width="600">
 
-## Tools Used
+## Tools/Skills Used
 - Metric Wrenches (Box-End and Open-End)
 - Torque Wrench
 - Screw Drivers (Assortment)
@@ -15,6 +15,9 @@ In 2021, a none-running, basket-case UTV was purchased. It had a 750cc carburate
 - Depth Gauge
 - Feeler Gauge
 - Valve Lash Wrench
+- Patience
+- Fine Tuning
+- Electrical Testing
 
 ## Tear Down
 The piston rings has worn through the cylinder lining and oil was leaking through it. To get to this point, everything around the engine had to be removed. Once it was just engine, the carb, the value covers, OHC, valve body, and then the cylinders were removed. Pistons, rings, and cylinders were then ordered. The urge to buy higher compression components was kept under control. The valve body was checked for any warping, and it was found to still be true.

@@ -5,8 +5,10 @@ This is my favorite project so far. Originally I didn't want a scooter, but as I
 - MIG Welding
 - Breadboards
 - Fusion 360 (Design and Simulation)
-- VS Code
+- platformIO
 - Angle Iron
 - Band Saw
 - Drill Press w/ milling clamp
 - Drill/Impact Driver
+- Oxy-Acetylene Torch
+- 

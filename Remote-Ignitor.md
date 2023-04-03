@@ -12,9 +12,9 @@ The initial plan was rocket ignition. I needed to turn a PWM signal from an Airp
 2. 2.2ohm
 3. 1ohm
 
-<img src="https://user-images.githubusercontent.com/111907274/229628622-878a6561-7a14-42e3-b8b0-165efb21a4a7.png" height="400">
+<img src="https://user-images.githubusercontent.com/111907274/229628622-878a6561-7a14-42e3-b8b0-165efb21a4a7.png" height="300">
 
-<img src="https://user-images.githubusercontent.com/111907274/229632852-1e94328b-6025-4d3c-a07e-a61e17d16548.png" height="400">
+<img src="https://user-images.githubusercontent.com/111907274/229632852-1e94328b-6025-4d3c-a07e-a61e17d16548.png" height="300">
 
 
 

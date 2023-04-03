@@ -8,13 +8,14 @@ I am was always on the look out new equipment to add to the Lawn Care Business. 
 - Welder
 - Oxy-acetylene torch
 - Angle Grinder
-- Tire Batch
+- Metric Tap and Die
 - Multimeter
+- Tire Patching Kit
 - Standard Wrenches/Sockets
 - Basic Hand tools
 
 ## Work Needed
-This was a very beat up mower, the only good items were the hydraulic components and the frame. This is a summary of the work needed.
+This was a very beat-up mower, the only good items were the hydraulic components and the frame. This is a summary of the work needed.
 1. Pressure wash
 2. Patch and Inflate 3 of 4 tires
 3. Paint all moving parts
@@ -34,7 +35,7 @@ This was a very beat up mower, the only good items were the hydraulic components
 <img src="https://user-images.githubusercontent.com/111907274/229401778-98b99ac4-d421-49a7-becb-6a949723e2c0.png" width="400">
 
 ## Revamp
-I started with the Engine. It was a vertical-shaft Kawasaki V2. It is a great engine, but the parts were no longer made, and this engine had been run without an air filter for years. I decided to entirely remove it and buy a new Kohler engine from a surplus store. Kawasaki is my preferred brand, but money forced my hand in this case. See Picture below. After installing the new engine, a wiring harness was made. The new engine was electric start only (the previous was pull-start only) so I had to make a solution. A battery box was made from angle iron, starter relay for a jeep was used, and 6-gauge wire was run between all the components. With the large electric done, the control wires were planned out. The Starter solenoid, fuel relay, kill switch, and safeties all needed to be connected. The harness was made and placed inside of corrugated tubes. A new brake pad was researched and ordered. The brakes and drums were then aligned. All tires were inflated and patched/plugged as necessary. The control linkages and parking brake rod were all bent and the threaded portions beat up to the point that adjustment wasn't really an option. I used new 3/8in steel rod and 3/8 all-thread that was welded together, and headed with a torch to add the proper bends. These rods and all other control components were then painted black. The deck spindles were inspected, lubed, and reinstalled. Blades were sharpened, and then fluids checked.
+I started with the Engine. It was a vertical-shaft Kawasaki V2. It is a great engine, but the parts were no longer made, and this engine had been run without an air filter for years. I decided to entirely remove it and buy a new Kohler engine from a surplus store. Kawasaki is my preferred brand, but money forced my hand in this case. See Picture below. The mount holes on the new engine didn't come tapped, so a bottom tap was used to thread holes. The bolt-pattern was captured using the "sharpie and cardboard" method. After installing the new engine, a wiring harness was made. The new engine was electric start only (the previous was pull-start only) so I had to make a solution. A battery box was made from angle iron, starter relay for a jeep was used, and 6-gauge wire was run between all the components. With the large electric done, the control wires were planned out. The Starter solenoid, fuel relay, kill switch, and safeties all needed to be connected. The harness was made and placed inside of corrugated tubes. A new brake pad was researched and ordered. The brakes and drums were then aligned. All tires were inflated and patched/plugged as necessary. The control linkages and parking brake rod were all bent and the threaded portions beat up to the point that adjustment wasn't really an option. I used new 3/8in steel rod and 3/8 all-thread that was welded together, and headed with a torch to add the proper bends. These rods and all other control components were then painted black. The deck spindles were inspected, lubed, and reinstalled. Blades were sharpened, and then fluids checked.
 
 <img src="https://user-images.githubusercontent.com/111907274/229402044-562d64b4-d02f-473f-b06e-126e3dcf8782.png" height="250">
 <img src="https://user-images.githubusercontent.com/111907274/229405305-4678968c-dce1-4810-985e-bb00df460f16.jpg" height="250">

@@ -20,7 +20,7 @@ The initial plan was rocket ignition. I needed to turn a PWM signal from an Airp
 
 ## Results
 
-The result was a 3 channel remote Ingitor. The remote can be configured to have 3 switch activate a different channel. The biggest use was the 40mA-max on the GPIO pins. It also took 1—2 seconds for the resistor to reach its auto-Ingition point.
+The result was a 3 channel remote Ingitor. The remote can be configured to have 3 switch activate a different channel. The biggest use was the 40mA-max on the GPIO pins. It also took 1—2 seconds for the resistor to reach its auto-Ingition point. See attached video for a demonstration.
 
 <img src="https://user-images.githubusercontent.com/111907274/229633676-c3abebda-0743-4d14-8547-6382ac59fc71.png" height="400">
 

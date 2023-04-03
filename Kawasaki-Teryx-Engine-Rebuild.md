@@ -29,7 +29,7 @@ The piston rings has worn through the cylinder lining and oil was leaking throug
 
 
 ## Assembly
-Once the parts arrived the meticulous process of the reassembly was started. On multiple occasions, I had some choice words for the engineers at Kawasaki. The hardest part was getting the timing right. The dual carbs were a little beyond my equipment, so I had a local power-sports shop tune it. Before selling I cleaned the plastics and put on new tires.
+Once the parts arrived the meticulous process of the reassembly was started. Pistons, rings, gasket, cylinder, head gasket, valve body, cams, timing, valve covers, and then valve lash. On multiple occasions, I had some choice words for the engineers at Kawasaki. The hardest part was getting the timing right. The dual carbs were a little beyond my equipment, so I had a local power-sports shop tune it. Before selling I cleaned the plastics and put on new tires.
 
 ## Result
 In the end, it ran very well and looked better than it had in a very long time. In the end it was sold for 400% what I had into it.

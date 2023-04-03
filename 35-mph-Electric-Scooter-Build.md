@@ -11,4 +11,15 @@ This is my favorite project so far. Originally I didn't want a scooter, but as I
 - Drill Press w/ milling clamp
 - Drill/Impact Driver
 - Oxy-Acetylene Torch
-- 
+- Deburrer
+- VESC
+- ESP 32
+- SendCutSend
+
+## Version 0 
+
+## Version 1
+
+## Version 2 
+
+## Version 3 

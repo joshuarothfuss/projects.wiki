@@ -39,7 +39,7 @@ This was to improve upon the previous version by adding a motor.
 - **Results**
     By the end a had an electric scooter that technically worked. It was loaded with issues, the biggest one was the gearing was loud, and a high failure point. The RC parts just couldn't handle real use. The flex in the plate that I mounted the motor and gears to also deformed to much and cause chain derailment, and gear striping.
 <img src="https://user-images.githubusercontent.com/111907274/229561861-64bee3f6-6dec-45bb-8941-a9451fd03b73.png" height="300">
-<img src="https://user-images.githubusercontent.com/111907274/229563657-35d64d49-e1f7-4a0c-a0f7-b80f9aa52d33.png" height="300"
+<img src="https://user-images.githubusercontent.com/111907274/229563657-35d64d49-e1f7-4a0c-a0f7-b80f9aa52d33.png" height="300">
 
 ## Version 2 
 Version 2 is where there was some real success. It used the frame from last version, but upgraded all the electronics
